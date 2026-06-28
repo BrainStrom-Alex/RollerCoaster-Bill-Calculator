@@ -15,3 +15,11 @@ if height>= 120:
     else:
         print("Adult ticket is $9.")
         bill = 9
+    picture = input("Do you want to click pictures on rollercoaster. Type y for Yes and n for No: ")
+    if picture == "y":
+        t_bill = bill+3
+        print(f"Your total bill is ${t_bill}")
+        print("Enjoy the ride!")
+    if picture == "n":
+        print(f"Your bill is ${bill}")
+        print("Enjoy the ride!")
