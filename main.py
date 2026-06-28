@@ -23,3 +23,9 @@ if height>= 120:
     if picture == "n":
         print(f"Your bill is ${bill}")
         print("Enjoy the ride!")
+
+else:
+    print("Sorry,")
+    print("You cannot ride on the rollercoaster.")
+    print("Get taller to ride on it.")
+    print("Thank You")
